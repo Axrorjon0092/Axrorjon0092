@@ -23,7 +23,6 @@
 
 | Loyiha | Tavsif | Havola |
 |--------|--------|--------|
-| 🔤 **Alifbo bog'i** | Interaktiv o'quv loyihasi | [Kod](https://github.com/Axrorjon0092/alifbo-bogi) |
 | 📚 **EduConnect** | Interaktiv o'quv platformasi | Tez orada |
 | 🗺 **Kampus navigatsiyasi** | Qo'qon universiteti uchun geolokatsiya ilovasi | Ishlab chiqilmoqda |
 | 🎨 **MEROSVERSE** | Milliy naqshlar sehri: multfilm, 31 mashg'ulot, 248 o'yin (UZ/RU) | [Kod](https://github.com/Axrorjon0092/merosverse) · [Sinab ko'rish](https://axrorjon0092.github.io/merosverse/) |
